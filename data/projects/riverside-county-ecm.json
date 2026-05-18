@@ -1,0 +1,66 @@
+{
+  "slug": "riverside-county-ecm",
+  "name": "Riverside County — ECM Integration Initiative",
+  "clientOrg": "Riverside County DHS",
+  "program": "Enhanced Care Management & Community Supports",
+  "closedDate": "May 2026",
+  "leadConsultant": "Facktor Consulting",
+  "status": "active",
+  "accessCode": "riverside2026",
+  "contactEmail": "hello@facktor.com",
+  "documents": [
+    {
+      "id": "doc1",
+      "name": "ECM Program Strategy Memo — Final",
+      "type": "pdf",
+      "tag": "memo",
+      "date": "Apr 2026",
+      "size": "320 KB",
+      "path": "/uploads/riverside-county-ecm/ecm-strategy-memo.pdf"
+    },
+    {
+      "id": "doc2",
+      "name": "Community Supports Implementation Guide",
+      "type": "docx",
+      "tag": "guide",
+      "date": "Mar 2026",
+      "size": "1.1 MB",
+      "path": "/uploads/riverside-county-ecm/cs-implementation-guide.docx"
+    },
+    {
+      "id": "doc3",
+      "name": "Lead Entity Assessment & Gap Analysis",
+      "type": "pdf",
+      "tag": "report",
+      "date": "Feb 2026",
+      "size": "540 KB",
+      "path": "/uploads/riverside-county-ecm/gap-analysis.pdf"
+    },
+    {
+      "id": "doc4",
+      "name": "ECM Staff Onboarding Training Deck",
+      "type": "pptx",
+      "tag": "training",
+      "date": "Mar 2026",
+      "size": "4.2 MB",
+      "path": "/uploads/riverside-county-ecm/staff-onboarding.pptx"
+    },
+    {
+      "id": "doc5",
+      "name": "Project Closeout Summary Memo",
+      "type": "pdf",
+      "tag": "memo",
+      "date": "May 2026",
+      "size": "280 KB",
+      "path": "/uploads/riverside-county-ecm/closeout-memo.pdf"
+    }
+  ],
+  "customResources": [],
+  "customFunding": [],
+  "stats": {
+    "ecmLeadsServed": 2,
+    "csParticipants": 340,
+    "customLabel": "Trainings delivered",
+    "customValue": "8"
+  }
+}
